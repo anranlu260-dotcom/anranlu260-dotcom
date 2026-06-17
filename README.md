@@ -1,20 +1,41 @@
-# Hi, I'm Anran Lu 👋
+# Anran Lu
 
-I'm learning programming and building my GitHub profile step by step.
+Hi, I'm Anran Lu.
+
+I'm currently learning programming, GitHub, and software development.  
+I am interested in web development, AI tools, automation, and building useful small projects.
+
+---
 
 ## About Me
 
-- Currently learning: programming, GitHub, and software development
-- Interested in: web development, AI tools, and automation
-- Open to learning through small practice projects
+- Currently learning: GitHub, Git, HTML, CSS, JavaScript, and Python
+- Interested in: web development, AI tools, automation, and software development
+- Goal: build practical projects step by step and improve my coding skills
 
-## Tech Stack
+> Focus: programming / web development / AI tools / automation
 
-- GitHub
-- Git
+---
+
+## Skills
+
+- GitHub & Git
 - HTML / CSS / JavaScript
 - Python
+- Basic web development
+
+---
+
+## Learning Plan
+
+- Build my first personal website
+- Practice small JavaScript projects
+- Learn how to use GitHub to manage code
+- Create and publish beginner-friendly projects
+
+---
 
 ## Contact
 
 - Email: anranlu007@outlook.com
+- GitHub: [anranlu260-dotcom](https://github.com/anranlu260-dotcom)
