@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Anran Lu 👋
 
-<!--
-**anranlu260-dotcom/anranlu260-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning programming and building my GitHub profile step by step.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently learning: programming, GitHub, and software development
+- Interested in: web development, AI tools, and automation
+- Open to learning through small practice projects
+
+## Tech Stack
+
+- GitHub
+- Git
+- HTML / CSS / JavaScript
+- Python
+
+## Contact
+
+- Email: anranlu007@outlook.com
